@@ -19,16 +19,18 @@ namespace Blog.API.Controllers
 
         [HttpPost]
         [Route("login")]
-        public async Task<IActionResult> Login([FromBody]LoginRequestDto loginRequestDto)
+        public async Task<IActionResult> Login(LoginRequestDto loginRequestDto)
         {
-            return Ok("Login Successful");
+            var response = await _authService.Login(loginRequestDto);
+            return Ok(response);
         }
 
         [HttpPost]
         [Route("register")]
         public async Task<IActionResult> Register(RegisterRequestDto registerRequestDto)
         {
-            return Ok("Register Successful");
+            var response = await _authService.Register(registerRequestDto);
+            return Ok(response);
         }
     }
 }

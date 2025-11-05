@@ -34,7 +34,7 @@ namespace Blog.Infrastructure.Persistence
            .IsUnique();
 
             modelBuilder.Entity<User>()
-                .HasIndex(u => u.Username)
+                .HasIndex(u => u.UserName)
                 .IsUnique();
         }
     }

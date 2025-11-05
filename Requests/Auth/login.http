@@ -4,7 +4,7 @@ POST {{Blog.API_HostAddress}}/api/auth/login
 Accept: application/json
 Content-Type: application/json
 {
-  "email": "testuser",
-  "password": "Test@1234"
+  "email": "testuser@email.com",
+  "password": "Test@12345"
 }
 ###

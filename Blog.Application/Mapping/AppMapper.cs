@@ -15,6 +15,7 @@ namespace Blog.Application.Mapping
         public AppMapper()
         {
              CreateMap<User, AuthResponseDto>();
+             CreateMap<RegisterRequestDto, User>();
         }
     }
 }

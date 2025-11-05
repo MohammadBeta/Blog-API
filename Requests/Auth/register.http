@@ -5,6 +5,8 @@ Accept: application/json
 Content-Type: application/json
 
 {
-
+  "email": "testuser@email.com",
+  "userName": "testuser",
+  "password": "Test@1234"
 }
 ###
