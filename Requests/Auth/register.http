@@ -1,0 +1,10 @@
+@Blog.API_HostAddress = http://localhost:5011
+
+POST {{Blog.API_HostAddress}}/api/auth/register
+Accept: application/json
+Content-Type: application/json
+
+{
+
+}
+###
